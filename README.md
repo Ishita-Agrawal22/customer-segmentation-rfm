@@ -1,5 +1,7 @@
 # Customer segmentation: who to keep and who to win back
 
+**[Open the live dashboard](https://ishita-agrawal22.github.io/customer-segmentation-rfm/output/dashboard.html)**
+
 An RFM (recency, frequency, monetary) analysis of 1.07 million invoice lines from a UK online gift wholesaler, built in PostgreSQL with an interactive HTML dashboard. This is a personal portfolio project on a public dataset. It is not client or employer work.
 
 **The question:** which customers bring in the money, which of them have gone quiet, and who should be contacted first?
@@ -27,7 +29,7 @@ Data covers 1 December 2009 to 9 December 2011: 36,346 orders from 5,839 custome
 
 ## Dashboard
 
-[`output/dashboard.html`](output/dashboard.html) is one offline file. Download it and open it in a browser.
+[`output/dashboard.html`](output/dashboard.html) is one file that also works offline. [Open it live](https://ishita-agrawal22.github.io/customer-segmentation-rfm/output/dashboard.html).
 
 | View | What you can do |
 |---|---|
